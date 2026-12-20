@@ -1,0 +1,37 @@
+# Dados da máquina, dependências e caches
+.env
+.env.*
+*.local
+.local/
+*.log
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+*.pem
+*.key
+*.pfx
+*.p12
+Thumbs.db
+.DS_Store
+# As 60 aulas e as faixas do estúdio entram no histórico.
+/edicao2/
+/Vila-dos-agentes.mp4
+/*.zip
+/estudio/anterior/
+/estudio/deps/
+/estudio/*.jpg
+/estudio/*.png
+/estudio/*.wav
+/estudio/teste.mp3
+
+# Configurações locais
+*.secrets
+*.keystore
+*.kdbx

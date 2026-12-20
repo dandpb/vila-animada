@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vila dos agentes • Cinema</title>
+<style>
+@font-face{font-family:Baloo;src:url(baloo-2.woff2)}
+@font-face{font-family:Nunito;src:url(nunito.woff2)}
+*{box-sizing:border-box}body{--ink:#192846;--sun:#ffbf30;--accent:var(--sun);background:#fff9e9;color:var(--ink);font:17px Nunito,Arial;margin:0}button,input,a{font:inherit;color:inherit}a{text-decoration:none}button,a,label{cursor:pointer}button,a{transition:background .15s}button{border:0;background:none}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #137ace;outline-offset:2px}header{display:flex;align-items:center;gap:12px;background:white;border-bottom:3px solid;padding:14px max(3vw,(100vw - 1480px)/2)}header strong{font:clamp(24px,2.4vw,34px)/1 Baloo;letter-spacing:-.7px}header small{margin-left:auto}header a, .action{padding:10px 17px;background:var(--sun);border:2px solid var(--ink);border-radius:13px;box-shadow:0 3px var(--ink);display:inline-flex;align-items:center;gap:9px}main{max-width:1540px;padding:28px 30px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(342px,28%);gap:26px}
+video{display:block;aspect-ratio:16/9;width:100%;background:#192846;border-radius:18px;border:3px solid;box-shadow:0 5px var(--ink)}
+aside{border:2px solid;border-radius:20px;background:#fff;overflow:hidden;box-shadow:0 4px var(--ink);display:flex;flex-direction:column;height:clamp(530px,calc(80vh - 10px),845px)}
+h1,h2,p{margin:0}h1,h2{font:32px/1.12 Baloo}h1{font-size:clamp(25px,2.8vw,40px);letter-spacing:-.6px}aside section{padding:17px 17px 11px;border-bottom:2px solid}aside section div,.row,nav{display:flex;align-items:center;gap:9px;justify-content:space-between}aside section div{margin-bottom:10px}input[type=search]{width:100%;background:#f5f4ee;border:1px solid #d4d6d9;border-radius:10px;padding:9px 12px;font-size:16px}#lista{overflow:auto;padding:9px;scrollbar-width:thin;scrollbar-color:#bcc6cf transparent}#lista button{display:flex;align-items:center;text-align:left;width:100%;border-radius:10px;gap:11px;padding:10px;border:2px solid transparent;font:16px/1.2 Nunito}
+#lista button b{background:#edf1f3;flex:none;border-radius:9px;padding:7px;min-width:36px;text-align:center}#lista button small{margin-left:auto;font-size:13px;font-variant-numeric:tabular-nums}
+#lista button[aria-current=true]{background:#fff0c2;border-color:var(--ink)}#lista button[aria-current=true] b{background:var(--ink);color:white}#lista button:hover,nav button:hover,#respostas button:hover{background:#eff4ff}#lista p{font:14px Nunito;text-transform:uppercase;letter-spacing:1px;margin:17px 10px 6px}#lista p:first-child{margin-top:6px}nav{margin:14px 0 1px;gap:4px}nav button{border:1.5px solid;border-radius:9px;padding:6px 8px;font-size:14px;flex:auto}nav button[aria-pressed=true]{background:var(--ink);color:white}.row{margin-top:25px}.kicker{letter-spacing:1.4px;text-transform:uppercase;font-size:13px;display:inline-block;border-radius:6px;padding:5px 9px;background:var(--accent);margin-bottom:8px}.actions{display:flex;gap:10px;align-items:center}.actions button{font-size:24px;line-height:1;background:#fff;border:2px solid;border-radius:50%;width:48px;height:48px;box-shadow:0 3px}.actions button:last-child,.action{background:var(--accent)}button:disabled{opacity:.35;cursor:default}label{display:flex;align-items:center;gap:5px;font-size:15px}input[type=checkbox]{accent-color:var(--ink);width:19px;height:19px}
+hr{border:none;border-top:2px dashed #d5cdb9;margin:20px 0 0}details{margin:24px 0;line-height:1.55}summary{cursor:pointer}details p{margin:12px 0;font:17px/1.6 system-ui}dialog{max-width:min(560px,94vw);padding:26px;border:3px solid;border-radius:20px;color:inherit;box-shadow:0 6px}dialog::backdrop{background:#12203ac9}#respostas button{display:block;text-align:left;width:100%;margin:12px 0;padding:12px;border:2px solid;border-radius:12px}#explica{line-height:1.45}#fechar{float:right;font-size:24px}#avanca{margin-top:16px}#avanca[hidden]{display:none}#quiz:hover,.actions button:hover,header a:hover{background:#ffdc78}#visto{font-size:14px}
+@media(max-width:950px){main{grid-template-columns:100%;padding:18px 14px}aside{height:535px}header small{display:none}header a{margin-left:auto;padding:8px;font-size:14px}header{gap:6px}svg{width:40px}.actions button{width:40px;height:40px}details{margin-bottom:0}.row{gap:10px}.action{font-size:15px;padding:9px 11px}label{font-size:14px}h2{font-size:26px}}
+@media(max-width:490px){header strong{max-width:102px}header a{max-width:150px;text-align:center;line-height:1.2}.kicker{font-size:11px}nav button{padding:6px 5px}}
+
+#fim p,#pratica p{margin:14px 0}#fim footer{display:flex;flex-wrap:wrap;gap:14px}
+#experimento{background:white}#cenario{display:flex;gap:8px;flex-wrap:wrap}
+#cenario button{border:2px solid var(--ink);border-radius:10px;padding:9px 12px}
+#cenario button[aria-pressed="true"]{background:var(--accent)}
+#resultado{min-height:168px;margin:18px 0 0;border-top:2px dashed #ced4db;padding-top:13px}
+#resultado b{display:block;font:26px/1.25 Baloo}
+#resultado .dado{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0}
+#resultado .dado span{display:inline-block;padding:7px 10px;background:#ecf2f6;border-radius:9px}
+#resultado .dado span:last-child{background:var(--accent)}
+#resultado .dado i{font:22px Baloo}
+dialog{width:min(590px,94vw);max-height:92dvh;overflow-y:auto}
+.dialogx{float:right;font-size:28px;line-height:1}
+#controle{flex-wrap:wrap}#controle label{margin-left:auto}#avanca:not([hidden]){display:inline-block}
+#passos{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+#passos button{font:15px Nunito;border:1px solid #8793a1;border-radius:10px;padding:6px 10px}
+#passos button[aria-current=true]{background:var(--ink);color:white}
+#texto button{display:block;text-align:left;font:16px/1.45 system-ui;margin:10px 0;padding:12px;background:white;border-radius:10px;border-left:5px solid var(--accent)}
+#lista button[aria-current=true]{background:#fff1bc}
+@media(max-width:670px){#controle label{margin:8px auto 0 0}#controle{justify-content:flex-start}dialog{padding:19px}#passos button{font-size:14px}#controle .action{font-size:14px}}
+</style>
+<header><svg viewBox="0 0 60 55" width="54" aria-hidden="true"><g stroke="#192846" stroke-width="3"><path d="M30 17V6"/><circle cx="30" cy="6" r="4" fill="#ff6452"/><rect x="5" y="13" width="50" height="38" rx="12" fill="#ffbf30"/><rect x="10" y="23" width="40" height="22" rx="9" fill="#192846"/><path d="M21 31v6m18-6v6" stroke-linecap="round" stroke="#55dfef" stroke-width="5"/></g></svg><strong>Vila dos agentes</strong><small>60 curtas · 25 min 29 s</small><a href="Vila-dos-agentes.mp4">▶ Filme completo</a></header>
+<main><article>
+<video id="tela" controls playsinline preload="metadata" aria-label="Curta animado"></video>
+<div class="row"><div><span class="kicker" id="topico"></span><h1 id="titulo"></h1></div><div class="actions"><button id="voltar" aria-label="Aula anterior">←</button><button id="proxima" aria-label="Próxima aula">→</button></div></div>
+<div id="passos" aria-label="Rever uma cena"></div><hr><div id="controle" class="row"><button class="action" id="experimento">Experimentar</button><button class="action" id="quiz">Revisar módulo</button><label><input type="checkbox" id="auto" checked>Reprodução contínua</label></div>
+<details><summary>Ler a narração</summary><div id="texto"></div></details>
+</article>
+<aside><section><div><h2>Episódios</h2><span id="visto"></span></div><input id="busca" type="search" aria-label="Buscar conceito" placeholder="Buscar conceito ou exemplo"><nav id="filtro"></nav></section><div id="lista"></div></aside>
+</main>
+<dialog id="fim" aria-labelledby="nomefim"><button class="dialogx" aria-label="Fechar" onclick="this.parentNode.close()">×</button><span class="kicker">Fim do módulo</span><h2 id="nomefim"></h2><p>Relembre o que acabou de assistir com cinco perguntas comentadas.</p><footer><button id="revisar" class="action">Revisar agora</button><button id="continuar" class="action"></button></footer></dialog>
+<dialog id="pratica" aria-labelledby="desafio"><button class="dialogx" aria-label="Fechar" onclick="this.parentNode.close()">×</button><span class="kicker" id="nomepratica"></span><h2 id="desafio"></h2><p>Mude a entrada e compare os resultados.</p><div id="cenario"></div><div id="resultado" aria-live="polite"></div></dialog>
+<dialog id="teste" aria-labelledby="enunciado"><button id="fechar" aria-label="Fechar">×</button><span class="kicker" id="numero"></span><h2 id="enunciado"></h2><div id="respostas"></div><p id="explica" aria-live="polite"></p><button id="avanca" class="action" hidden>Próxima</button></dialog>
+<script src="aulas.js"></script><script src="pratica.js"></script><script>
+const $=x=>document.getElementById(x),v=$('tela'),mod=i=>i<20?0:i<44?1:2,nomes=['SDLC','Eve e Foreman','OpenRAG'],pad=n=>String(n).padStart(2,0),limpo=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+let i=0,m=-1,feitos=new Set(),quest=0,pontos=0
+try{feitos=new Set(JSON.parse(localStorage.vilaVistos||'[]'))}catch{}
+const btn=(text,act)=>{const b=document.createElement('button');b.textContent=text;b.onclick=act;return b}
+function lista(pos=false){
+const l=$('lista'),old=l.scrollTop;l.replaceChildren();let g=-1
+$('visto').textContent=feitos.size+' de 60 vistos'
+Array.from($('filtro').children).forEach((b,n)=>b.setAttribute('aria-pressed',n==m+1))
+aulas.forEach((a,j)=>{
+if(m>=0&&mod(j)!=m||!limpo([a.title,a.focus,nomes[mod(j)],...a.beats.map(b=>b[3])].join(' ')).includes(limpo($('busca').value.trim())))return
+if(g!=mod(j)){g=mod(j);const p=document.createElement('p');p.textContent=nomes[g];l.append(p)}
+const b=btn('',()=>abrir(j,true));b.setAttribute('aria-current',j==i);let n=document.createElement('b'),time=document.createElement('small')
+n.textContent=feitos.has(j)?'✓':pad(j+1);time.textContent='0:'+pad(Math.round(a.frames.reduce((a,b)=>a+b)/24))
+b.append(n,a.title,time);l.append(b)
+})
+if(!l.children.length)l.textContent='Nenhum episódio encontrado.'
+l.scrollTop=old
+if(pos){let ativo=l.querySelector('[aria-current=true]');if(ativo){let y=ativo.getBoundingClientRect().top-l.getBoundingClientRect().top;if(y<0||y>l.clientHeight-65)l.scrollTop+=y-84}}
+}
+let retorno=false,marcas=[]
+function rever(k){
+  const src=v.src,seg=marcas[k]
+  function ir(){if(src===v.src){v.currentTime=seg;v.play().catch(()=>{})}}
+  if(v.readyState>0)ir();else v.addEventListener('loadedmetadata',ir,{once:true})
+}
+function sinal(){Array.from($('passos').children).forEach((el,k)=>el.setAttribute('aria-current',v.currentTime>=marcas[k]&&v.currentTime<(marcas[k+1]??Infinity)))}
+v.ontimeupdate=sinal
+function abrir(j,play){
+i=j;let a=aulas[i];let file='filmes/'+pad(i+1),rate=v.playbackRate
+v.poster=file+'.jpg';v.src=file+'.mp4';v.playbackRate=rate
+$('titulo').textContent=a.title;$('topico').textContent=pad(i+1)+' / '+nomes[mod(i)]+' · '+a.focus
+marcas=a.frames.map((_,k)=>a.frames.slice(0,k).reduce((s,f)=>s+f,0)/24)
+$('texto').replaceChildren(...a.beats.map((b,k)=>btn(b[3],()=>rever(k))))
+$('passos').replaceChildren(...marcas.map((s,k)=>btn('Cena '+(k+1)+' · 0:'+pad(Math.floor(s)),()=>rever(k))))
+sinal()
+$('quiz').textContent='Revisar '+['SDLC','Eve','OpenRAG'][mod(j)]
+$('voltar').disabled=i==0;$('proxima').disabled=i==59;document.body.style.setProperty('--accent',['#ffbf30','#c4b2ff','#6be6bb'][mod(i)])
+if(m!=-1&&m!=mod(i))m=-1
+if(!limpo([a.title,a.focus,nomes[mod(i)],...a.beats.map(b=>b[3])].join(' ')).includes(limpo($('busca').value.trim())))$('busca').value=''
+history.replaceState(null,'','#'+(i+1));lista(true);if(play)v.play().catch(()=>{})
+}
+v.onended=()=>{feitos.add(i);try{localStorage.vilaVistos=JSON.stringify([...feitos])}catch{}lista()
+if([19,43,59].includes(i)){fronteira();return}
+if($('auto').checked&&!$('busca').value.trim())abrir(i+1,true)}
+function fronteira(){
+ $('nomefim').textContent=nomes[mod(i)]
+ $('continuar').textContent=i==59?'Voltar ao início':'Seguir para '+nomes[mod(i+1)]
+ if(!$('fim').open)$('fim').showModal()
+}
+$('continuar').onclick=()=>{$('fim').close();abrir((i+1)%60,i!==59)}
+$('revisar').onclick=()=>{$('fim').close();revisao(true)}
+$('experimento').onclick=()=>{v.pause();demonstrar(i);$('pratica').showModal()}
+$('voltar').onclick=()=>abrir(i-1,true);$('proxima').onclick=()=>abrir(i+1,true)
+$('busca').oninput=()=>{lista();$('lista').scrollTop=0}
+;['Todos','SDLC','Eve','OpenRAG'].forEach((s,k)=>$('filtro').append(btn(s,()=>{m=k-1;lista();$('lista').scrollTop=0})))
+function pergunta(){
+$('teste').scrollTop=0
+const q=perguntas[mod(i)][quest];$('numero').textContent=nomes[mod(i)]+' · '+(quest+1)+' de 5';$('enunciado').textContent=q.question
+$('explica').textContent='';$('avanca').hidden=true;$('respostas').replaceChildren()
+q.options.forEach((s,k)=>{let b=btn(s,()=>{
+let ok=q.correct==k;pontos+=Number(ok)
+Array.from($('respostas').children).forEach((x,h)=>{x.disabled=true;x.style.opacity=1;if(h==q.correct)x.style.background='#89ecc6';else if(h==k)x.style.background='#ffb7a3'})
+$('explica').textContent=(ok?'Acertou! ':'Confira a alternativa em verde. ')+q.explanation
+$('avanca').hidden=false;$('avanca').textContent=quest==4?'Concluir · '+pontos+'/5':'Próxima pergunta'
+});$('respostas').append(b)})
+}
+function revisao(voltar){retorno=voltar;v.pause();quest=pontos=0;pergunta();$('teste').showModal()}
+$('quiz').onclick=()=>revisao(false)
+$('teste').onclose=()=>{if(retorno){retorno=false;fronteira()}}
+$('fechar').onclick=()=>$('teste').close()
+$('avanca').onclick=()=>{if(++quest<5)pergunta();else $('teste').close()}
+const n=Number(location.hash.slice(1));abrir(Number.isInteger(n)&&n>=1&&n<=60?n-1:0,false)
+</script></html>
+

@@ -1,0 +1,302 @@
+;FFMETADATA1
+title=Vila dos agentes
+[CHAPTER]
+TIMEBASE=1/24
+START=0
+END=586
+title=01 • O ciclo do software
+[CHAPTER]
+TIMEBASE=1/24
+START=586
+END=1117
+title=02 • O gargalo da revisão
+[CHAPTER]
+TIMEBASE=1/24
+START=1117
+END=1582
+title=03 • Intenção
+[CHAPTER]
+TIMEBASE=1/24
+START=1582
+END=2115
+title=04 • Especificação
+[CHAPTER]
+TIMEBASE=1/24
+START=2115
+END=2662
+title=05 • Plano de trabalho
+[CHAPTER]
+TIMEBASE=1/24
+START=2662
+END=3169
+title=06 • Trabalho em andamento
+[CHAPTER]
+TIMEBASE=1/24
+START=3169
+END=3705
+title=07 • Processo e risco
+[CHAPTER]
+TIMEBASE=1/24
+START=3705
+END=4302
+title=08 • Construção em paralelo
+[CHAPTER]
+TIMEBASE=1/24
+START=4302
+END=4867
+title=09 • Critérios de aceite
+[CHAPTER]
+TIMEBASE=1/24
+START=4867
+END=5391
+title=10 • O candidato
+[CHAPTER]
+TIMEBASE=1/24
+START=5391
+END=5953
+title=11 • Amostra e produto
+[CHAPTER]
+TIMEBASE=1/24
+START=5953
+END=6585
+title=12 • O teste que pega o erro
+[CHAPTER]
+TIMEBASE=1/24
+START=6585
+END=7152
+title=13 • Recibo de verificação
+[CHAPTER]
+TIMEBASE=1/24
+START=7152
+END=7817
+title=14 • Regra e estado
+[CHAPTER]
+TIMEBASE=1/24
+START=7817
+END=8414
+title=15 • Três tipos de problema
+[CHAPTER]
+TIMEBASE=1/24
+START=8414
+END=8990
+title=16 • O portão da entrega
+[CHAPTER]
+TIMEBASE=1/24
+START=8990
+END=9544
+title=17 • Revisão do código
+[CHAPTER]
+TIMEBASE=1/24
+START=9544
+END=10097
+title=18 • Integração e entrega
+[CHAPTER]
+TIMEBASE=1/24
+START=10097
+END=10685
+title=19 • Operação e retorno
+[CHAPTER]
+TIMEBASE=1/24
+START=10685
+END=11265
+title=20 • Um piloto com limites
+[CHAPTER]
+TIMEBASE=1/24
+START=11265
+END=11832
+title=21 • Eve e Foreman
+[CHAPTER]
+TIMEBASE=1/24
+START=11832
+END=12415
+title=22 • O ciclo do modelo
+[CHAPTER]
+TIMEBASE=1/24
+START=12415
+END=13055
+title=23 • Canal de entrada
+[CHAPTER]
+TIMEBASE=1/24
+START=13055
+END=13670
+title=24 • A ponte entre serviços
+[CHAPTER]
+TIMEBASE=1/24
+START=13670
+END=14236
+title=25 • Instruções do agente
+[CHAPTER]
+TIMEBASE=1/24
+START=14236
+END=14816
+title=26 • Habilidade sob demanda
+[CHAPTER]
+TIMEBASE=1/24
+START=14816
+END=15505
+title=27 • Sessão e execução
+[CHAPTER]
+TIMEBASE=1/24
+START=15505
+END=16081
+title=28 • Turno de conversa
+[CHAPTER]
+TIMEBASE=1/24
+START=16081
+END=16648
+title=29 • Ponto de retomada
+[CHAPTER]
+TIMEBASE=1/24
+START=16648
+END=17278
+title=30 • Eventos ao vivo
+[CHAPTER]
+TIMEBASE=1/24
+START=17278
+END=17849
+title=31 • Estado da sessão
+[CHAPTER]
+TIMEBASE=1/24
+START=17849
+END=18494
+title=32 • Memória entre sessões
+[CHAPTER]
+TIMEBASE=1/24
+START=18494
+END=19159
+title=33 • Uma ferramenta de verdade
+[CHAPTER]
+TIMEBASE=1/24
+START=19159
+END=20000
+title=34 • Estações de trabalho
+[CHAPTER]
+TIMEBASE=1/24
+START=20000
+END=20594
+title=35 • Contrato de saída
+[CHAPTER]
+TIMEBASE=1/24
+START=20594
+END=21206
+title=36 • Artefato
+[CHAPTER]
+TIMEBASE=1/24
+START=21206
+END=21813
+title=37 • Ambiente isolado
+[CHAPTER]
+TIMEBASE=1/24
+START=21813
+END=22500
+title=38 • Aprovação humana
+[CHAPTER]
+TIMEBASE=1/24
+START=22500
+END=23147
+title=39 • Rastreamento
+[CHAPTER]
+TIMEBASE=1/24
+START=23147
+END=23721
+title=40 • Gatilho por evento
+[CHAPTER]
+TIMEBASE=1/24
+START=23721
+END=24350
+title=41 • Trabalho agendado
+[CHAPTER]
+TIMEBASE=1/24
+START=24350
+END=25048
+title=42 • Teste automatizado
+[CHAPTER]
+TIMEBASE=1/24
+START=25048
+END=25675
+title=43 • Avaliação do agente
+[CHAPTER]
+TIMEBASE=1/24
+START=25675
+END=26353
+title=44 • Da máquina ao serviço
+[CHAPTER]
+TIMEBASE=1/24
+START=26353
+END=26990
+title=45 • Buscar antes de responder
+[CHAPTER]
+TIMEBASE=1/24
+START=26990
+END=27624
+title=46 • Ingestão e extração
+[CHAPTER]
+TIMEBASE=1/24
+START=27624
+END=28243
+title=47 • Trechos com contexto
+[CHAPTER]
+TIMEBASE=1/24
+START=28243
+END=28931
+title=48 • Texto em números
+[CHAPTER]
+TIMEBASE=1/24
+START=28931
+END=29530
+title=49 • O índice de busca
+[CHAPTER]
+TIMEBASE=1/24
+START=29530
+END=30095
+title=50 • Busca semântica
+[CHAPTER]
+TIMEBASE=1/24
+START=30095
+END=30757
+title=51 • Filtros e quantidade
+[CHAPTER]
+TIMEBASE=1/24
+START=30757
+END=31394
+title=52 • Citações e vigência
+[CHAPTER]
+TIMEBASE=1/24
+START=31394
+END=32018
+title=53 • Quando falta contexto
+[CHAPTER]
+TIMEBASE=1/24
+START=32018
+END=32633
+title=54 • Do vetor à resposta
+[CHAPTER]
+TIMEBASE=1/24
+START=32633
+END=33315
+title=55 • Fluxos no Langflow
+[CHAPTER]
+TIMEBASE=1/24
+START=33315
+END=33971
+title=56 • Conectores e sincronização
+[CHAPTER]
+TIMEBASE=1/24
+START=33971
+END=34602
+title=57 • Reingestão
+[CHAPTER]
+TIMEBASE=1/24
+START=34602
+END=35277
+title=58 • Como integrar a busca
+[CHAPTER]
+TIMEBASE=1/24
+START=35277
+END=36004
+title=59 • Quem pode ler?
+[CHAPTER]
+TIMEBASE=1/24
+START=36004
+END=36697
+title=60 • Qualidade da recuperação
